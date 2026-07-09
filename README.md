@@ -71,11 +71,6 @@ postgresql-dba-toolkit/
 ## PostgreSQL 规范
 本项目的数据库开发运维规范见 `skills/postgresql_best_practices.md`，所有数据库相关决策请遵循该规范。
 ```
-
-### Amazon Quick Agent
-已创建 `PostgreSQL DBA` agent，参考文件为 `skills/postgresql_best_practices.md`。
-从 agent 选择器中选择 "PostgreSQL DBA" 即可使用。
-
 ### 通用 AI 助手
 将 `skills/postgresql_best_practices.md` 作为系统提示或知识库文件加载即可。
 
